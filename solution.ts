@@ -19,7 +19,6 @@ const formatValue = (input: FormatType): string | number | boolean => {
 const res1 = formatValue("hello world");
 const res2 = formatValue(5);
 const res3 = formatValue(false);
-console.log(res2);
 
 //>2
 type GetLengthType = string | number[];
